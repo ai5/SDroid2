@@ -1,0 +1,11 @@
+.sl/
+.zig-cache/
+zig-out/
+.git/config
+.git/
+*.nnue
+*.db
+*.bin
+docs/logs
+out
+
